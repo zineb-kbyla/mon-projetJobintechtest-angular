@@ -1,0 +1,17 @@
+<mat-card class="material-card">
+    <mat-card-header>
+        <mat-card-title>Liste des Personnes</mat-card-title>
+        <mat-card-subtitle>Données issues du Service</mat-card-subtitle>
+    </mat-card-header>
+    <mat-card-content>
+        <mat-list>
+            <mat-list-item *ngFor="let p of personnes">
+                <mat-icon matListItemIcon>person</mat-icon>
+                <div matListItemTitle>{{ p.prenom }} {{ p.nom }}</div>
+                <div matListItemLine>{{ p.age }} ans • {{ p.genre }}</div>
+                <div matListItemLine class="greeting-text">"{{ p.greet() }}"</div>
+                <mat-divider></mat-divider>
+            </mat-list-item>
+        </mat-list>
+    </mat-card-content>
+</mat-card>
